@@ -13,4 +13,6 @@
     * [**Adafruit Power Relay FeatherWing**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Power-Relay)
   * [**Sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors)
   * [**Power & Prototyping**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Power-and-Prototyping)
+    * [**Adafruit Parts Pal**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Parts-Pal)
+    * [**Lithium Ion Battery - 3.7v 2000mAh**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/LiPo)
 
