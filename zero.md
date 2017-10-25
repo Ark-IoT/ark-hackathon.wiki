@@ -21,15 +21,16 @@
 
 ## pinout
 
-| [pinout.xyz](https://pinout.xyz/pinout) |
+| |
 | :---: |
+| [pinout.xyz](https://pinout.xyz/pinout) |
 | <img src="https://raw.githubusercontent.com/ignitedPotato/node-red-contrib-pi-blaster/master/pinout.xyz.png" width="350"> |
 
 -----
 
 ## guides
 
-|  resource  | url |
+| | |
 | :--------: | :-: |
 | **Adafruit: Raspberry Pi Zero Creation** | https://learn.adafruit.com/raspberry-pi-zero-creation |
 | **Raspberry Pi Hardware Guide** | https://www.raspberrypi.org/learning/hardware-guide |
@@ -37,7 +38,7 @@
 -----
 
 ## images
-|  name  | url |
+| | |
 | :----: | :-: |
 | **Ark-IoT Core Image** | https://github.com/Ark-IoT/ark-iot-core-image| 
 | **Raspbian Stretch Lite** | https://www.raspberrypi.org/downloads/raspbian/ |
@@ -45,7 +46,8 @@
 -----
 
 ## libraries   
-|  name  | url |
+
+| | |
 | :----: | :-: |
 | **Node-RPIO** | https://github.com/jperkin/node-rpio |
 | **WiringPi** | https://github.com/WiringPi/WiringPi |
