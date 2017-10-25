@@ -91,29 +91,14 @@ bottom row:
 - TX/17 - this is the output from the module
 - 21 - General purpose IO pin #21
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 -----
 
 ## guides
 
 | | |
 | :--------: | :-: |
-| **Adafruit Feather Huzzah ESP8266: Overview** | https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview |
-| **How To: Up and Running with Adafruit HUZZAH Feather ESP8266** | http://imaginen4tion.blogspot.com/2015/12/how-to-up-and-running-with-adafruit.html |
-| **espressif.com: ESP8266 SDK's and Demos** | http://espressif.com/en/support/download/sdks-demos |
+| | |
+| | |
 
 -----
 
@@ -121,14 +106,10 @@ bottom row:
 
 | | |
 |:------- |:- |
-| **Node MCU for ESP8266** | http://nodemcu.com/index_en.html |
-| **github: Adafruit ESP8266** | https://github.com/adafruit/Adafruit_ESP8266 |
-| **github: Espressif ESP8266 Arduino Library** | https://github.com/esp8266/Arduino |
-| **github: Espressif/ESP8266 MESH DEMO** | https://github.com/espressif/ESP8266_MESH_DEMO |
-| **github: gmag11/painlessMesh** | https://github.com/gmag11/painlessMesh |
-| **github: me-no-dev/ESPAsyncWebServer** | https://github.com/me-no-dev/ESPAsyncWebServer |
-| **github: pulkin/ESP8266 Injection Examples** | https://github.com/pulkin/esp8266-injection-example |
-| **github: Robotto/ESPnfc** | https://github.com/Robotto/ESPnfc |
-| **github: sglvladi/meshquitto** | https://github.com/sglvladi/meshquitto |
+| | |
+| | |
+| | |
+| | |
+
 
 -----
