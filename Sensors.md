@@ -27,8 +27,3 @@
 | | | | |
 | [**Micro Servo**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Micro-Servo) | [**Magnetic Contact Switch**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Magnetic-Switch) | [**Piezo Buzzer**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Piezo) | [**Photo cell (CdS photoresistor)**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Photo-Cell) |
 | <img src="https://cdn-shop.adafruit.com/310x233/169-06.jpg" width="350"> | <img src="https://cdn-shop.adafruit.com/310x233/375-00.jpg" width="350"> | <img src="https://cdn-shop.adafruit.com/310x233/160-01.jpg" width="350"> | <img src="https://cdn-shop.adafruit.com/310x233/161-00.jpg" width="350"> |
-
-
- 
- 
-
