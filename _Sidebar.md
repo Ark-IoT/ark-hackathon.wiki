@@ -1,4 +1,4 @@
-* [**Welcome Aboard!**]((https://github.com/Ark-IoT/ark-hackprinceton/wiki/home)
+* [**Welcome Aboard!**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/home)
   * [**Kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit)
     * [**Boards**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Boards)
       * [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Zero)  
