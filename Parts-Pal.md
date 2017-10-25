@@ -1,7 +1,7 @@
 #### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors/) > **adafruit parts pal**
 
 ## **Adafruit Parts Pal**  
-<img src="https://cdn-shop.adafruit.com/310x233/2975-00.jpg" width="5000"> 
+<img src="https://cdn-shop.adafruit.com/310x233/2975-00.jpg" width="500"> 
 
 
 |  X  | 
