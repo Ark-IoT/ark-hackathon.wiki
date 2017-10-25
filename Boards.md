@@ -1,5 +1,11 @@
 #### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > **primary boards**
 
+* [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Zero)  
+* [**Adafruit Feather Huzzah ESP8266**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ESP8266) 
+* [**Adafruit Feather Huzzah32**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ESP32)
+
+-----
+
 ### [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/zero)  
 <img src="https://cdn-shop.adafruit.com/310x233/3400-05.jpg" width="350"> 
 
