@@ -1,11 +1,10 @@
-# Welcome to the Ark hackprinceton Wiki!
+# **Welcome Aboard!**
 
 This is a quick reference for your Ark IoT Kit.  
 Anyone is welcome to add to this resource!
 
 -----
 
-# **Welcome Aboard!**
 * [**Kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit)
   * [**Boards**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Boards)
     * [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Zero)  
