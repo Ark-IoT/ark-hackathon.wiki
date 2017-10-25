@@ -1,5 +1,13 @@
 #### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > **power & prototyping**
 
+-----
+
+# **Power & Prototyping**
+* [**Adafruit Parts Pal**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Parts-Pal)
+* [**Lithium Ion Battery - 3.7v 2000mAh**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/LiPo)
+
+-----
+
 ### **Power & Prototyping**
 
 [**Adafruit Parts Pal**](https://www.adafruit.com/product/2975)  
