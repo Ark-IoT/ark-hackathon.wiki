@@ -7,9 +7,11 @@ https://github.com/nebgnahz/awesome-iot-hacks
 
 | | |
 |:--- |:--- |
+| | |
 | **Arduino IDE & Web Editor** | https://www.arduino.cc/en/Main/Software |
 | | |
 | **VS Code** | https://code.visualstudio.com/ |
+| | |
 | **VS Code Arduino Extension** | https://github.com/Microsoft/vscode-arduino |
 | | |
 
@@ -66,16 +68,4 @@ https://github.com/nebgnahz/awesome-iot-hacks
 | | |
 | **libdeep** | https://github.com/bashrc/libdeep |
 | | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+
