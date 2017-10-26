@@ -32,6 +32,10 @@
 | | |
 | **Ark Ecosystem** | https://github.com/arkecosystem |
 | | |
+| **IPFS Project Directory** | https://github.com/ipfs/ipfs#project-directory |
+| | |
+| **IPFS Specs** | https://github.com/ipfs/specs/ |
+| | |
 | **List of Awesome Lists** | https://github.com/sindresorhus/awesome |
 | | |
 | **Awesome IoT & Hybrid** | https://github.com/weblancaster/awesome-IoT-hybrid |
@@ -39,6 +43,8 @@
 | **Awesome IPFS** | https://github.com/ipfs/awesome-ipfs |
 | | |
 | **Awesome Raspberry Pi** | https://github.com/thibmaek/awesome-raspberry-pi |
+| | |
+| **Awesome Mesh** | https://github.com/moarpepes/awesome-mesh |
 | | |
 | **Awesome IoT Hacks** | https://github.com/nebgnahz/awesome-iot-hacks |
 | | |
