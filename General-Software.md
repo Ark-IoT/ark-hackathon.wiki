@@ -24,6 +24,8 @@ https://github.com/nebgnahz/awesome-iot-hacks
 | | |
 | **Arduino** | https://github.com/arduino |
 | | |
+| **Raspberry Pi** | https://github.com/raspberrypi |
+| | |
 | **Adafruit** | https://github.com/adafruit |
 | | |
 | **Espressif** | https://github.com/espressif |
