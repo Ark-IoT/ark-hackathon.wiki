@@ -1,5 +1,3 @@
-https://github.com/nebgnahz/awesome-iot-hacks
-
 #### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > **general software**
 
 
