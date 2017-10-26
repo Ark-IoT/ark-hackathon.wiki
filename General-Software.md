@@ -20,7 +20,23 @@ https://github.com/nebgnahz/awesome-iot-hacks
 | | |
 |:--- |:--- |
 | | |
+| **Topics: Arduino** | https://github.com/topics/arduino |
+| | |
+| **Arduino** | https://github.com/arduino |
+| | |
+| **Adafruit** | https://github.com/adafruit |
+| | |
+| **Espressif** | https://github.com/espressif |
+| | |
 | **Ark Ecosystem** | https://github.com/arkecosystem |
+| | |
+| **List of Awesome Lists** | https://github.com/sindresorhus/awesome |
+| | |
+| **Awesome IoT & Hybrid** | https://github.com/weblancaster/awesome-IoT-hybrid |
+| | |
+| **Awesome IPFS** | https://github.com/ipfs/awesome-ipfs |
+| | |
+| **Awesome Raspberry Pi** | https://github.com/thibmaek/awesome-raspberry-pi |
 | | |
 | **Awesome IoT Hacks** | https://github.com/nebgnahz/awesome-iot-hacks |
 | | |
@@ -39,12 +55,14 @@ https://github.com/nebgnahz/awesome-iot-hacks
 | **Rabbitmq-Server** | https://github.com/rabbitmq/rabbitmq-server|
 | | |
 | **PirateBoxScripts-Webserver** | https://github.com/PirateBox-Dev/PirateBoxScripts_Webserver |
+| | |
 | **PirateBox-Mesh** | https://github.com/PirateBox-Dev/PirateBox-Mesh |
 | | |
+| **Tensorflow on Raspberry Pi**| https://github.com/samjabrahams/tensorflow-on-raspberry-pi |
 | | |
+| **Meshblu** | https://github.com/octoblu/meshblu |
 | | |
-| | |
-| | |
+| **libdeep** | https://github.com/bashrc/libdeep |
 | | |
 | | |
 | | |
