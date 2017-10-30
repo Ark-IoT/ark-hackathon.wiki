@@ -2,8 +2,6 @@ As a fully open source project, **ARK will live and die by it’s community cont
 
 ARK provides a large set of client APIs for developers to choose from. Below is a list of available APIs and links to their corresponding packages, sources and documentation with quick start examples for easier first steps.
 
-> A curated list of ARK Projects
-
 ## Table of Contents
 - [Client API Libraries](#libraries)
 - [Node Implementations](#node-implementation)
