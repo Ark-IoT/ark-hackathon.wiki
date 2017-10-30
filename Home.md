@@ -8,8 +8,8 @@ Anyone is welcome to add to this resource!
 -----
 
 * [**General Software**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/General-Software)
-* [**ARK SDK libraries and tools**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ARK-Blockchain-APIs-and-other-Software-resources)
-* [**Kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit)
+* [**ARK SDK libraries and tools**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ARK-SDK-libraries-and-tools)
+* [**Hardware Kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit)
   * [**Boards**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Boards)
     * [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Zero)  
     * [**Adafruit Feather Huzzah ESP8266**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ESP8266) 
