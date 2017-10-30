@@ -2,8 +2,6 @@ As a fully open source project, **ARK will live and die by it’s community cont
 
 ARK provides a large set of client APIs for developers to choose from. Below is a list of available APIs and links to their corresponding packages, sources and documentation with quick start examples for easier first steps.
 
-# Awesome Ark [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-
 > A curated list of ARK Projects
 
 ## Table of Contents
@@ -72,17 +70,6 @@ Libraries written in different languages providing an interface to an ARK blockc
 - [ArkCoin-Dashboard](https://github.com/Jarunik/arkcoin) - Dashboard for arkcoin
 - [Noah](https://github.com/faustbrian/noah) - Automated rebuild for ark-node
 
-## Hardware Integrations
-
-### Wallets
-- [Ark-Ledger](https://github.com/ArkEcosystem/ark-ledger) - Ledger App for Nano S and Nano Blue 
-
-## Internet Of Things
-- [Ark-IoT Hub](https://github.com/Guppster/Ark-IoTHub) - A hub API for controlling IoT-Modules
-- [Ark-IoT Module](https://github.com/Guppster/ARK-Lock) - A specification for IoT hardware to follow to interact with Hub
-- [Ark-Iot Controller](https://github.com/Guppster/Ark-IoTController) - A react native application for controlling Ark-IoT modules
-- [IoT-Proposals](https://github.com/sleepdefic1t/ark-IoT) - Ark IoT Proposals
-
 ## Bridges
 - [Aces](https://github.com/ark-aces) - Ethereum contract execution service repositories
 - [Aces-Backend](https://github.com/ark-aces/aces-backend) - Aces Backend
@@ -94,16 +81,4 @@ Libraries written in different languages providing an interface to an ARK blockc
 - [Ark-Wiki](https://github.com/ArkEcosystem/wiki) - The Ark Ecosystem Wiki 
 - [Ark-Media](https://github.com/Jarunik/ark-media) - Media collection
 - [Ark-Community-Fund-Github](https://github.com/arkcommunityfund) - Completed ACF projects
-
-## Contribute
-
-Contributions welcome! Read the [contribution guidelines](contributing.md) first.
-
-
-## License
-
-[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](http://creativecommons.org/publicdomain/zero/1.0)
-
-To the extent possible under law, Gurpreet Singh has waived all copyright and
-related or neighboring rights to this work.
 
