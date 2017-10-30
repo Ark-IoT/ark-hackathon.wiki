@@ -1,4 +1,5 @@
 * [**Welcome Aboard!**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/home)
+* [**ARK SDK: Libraries and Tools**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ARK-SDK-libraries-and-tools)
 * [**General Software**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/General-Software)
 * [**Kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit)
   * [**Boards**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Boards)
