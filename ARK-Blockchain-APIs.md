@@ -5,21 +5,13 @@ ARK provides a large set of client APIs for developers to choose from. Below is 
 > A curated list of ARK Projects
 
 ## Table of Contents
-
+- [Client API Libraries](#libraries)
 - [Node Implementations](#node-implementation)
-- [Client Libraries](#libraries)
 - [User Interfaces](#user-interfaces)
 - [Developer Tools](#developer-tools)
 - [Delegate Tools](#delegate-tools)
-- [Hardware Integrations](#hardware-integrations)
-- [Internet Of Things](#internet-of-things)
 - [Bridges](#bridges)
-- [Community Resources](#community-resourses)
-
-## Node Implementations
-
-- [Ark-Node](https://github.com/ArkEcosystem/ark-node) - The official Ark node.
-- [GoArk-Node](https://github.com/kristjank/goark-node) - Ark Node Implementation in GOLang 
+- [Community resources](#community-resources)
 
 ## Libraries
 
@@ -38,6 +30,11 @@ Libraries written in different languages providing an interface to an ARK blockc
 - [Ark-Rust](https://github.com/arkcommunityfund/rust-ark) - Rust Client
 - [SwiftyArk](https://github.com/arkcommunityfund/SwiftyArk) - A Swift Framework build for the Ark Ecosystem 
 - [Ark-Laravel](https://github.com/arkcommunityfund/Laravel-Ark) - An Ark bridge for Laravel 
+
+## Node Implementations
+
+- [Ark-Node](https://github.com/ArkEcosystem/ark-node) - The official Ark node.
+- [GoArk-Node](https://github.com/kristjank/goark-node) - Ark Node Implementation in GOLang 
 
 ## User Interfaces
 
