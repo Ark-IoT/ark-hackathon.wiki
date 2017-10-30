@@ -7,7 +7,7 @@ Anyone is welcome to add to this resource!
 
 ## Table of Contents
 * [**General Software**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/General-Software)
-* [**ARK SDK: Libraries and Tools**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ARK-SDK-libraries-and-tools)
+* [**ARK SDK: Libraries and Tools**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/ARK-SDK:-Libraries-and-tools)
 * [**Hardware Kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit)
   * [**Boards**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Boards)
     * [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Zero)  
