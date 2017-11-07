@@ -32,4 +32,5 @@ _ ~ 2.5A w/inductive loads
 
 | guide | url |
 |:--- |:--- |
+| | |
 | **Adafruit: Power Relay Featherwing Overview**| https://learn.adafruit.com/adafruit-power-relay-featherwing |
