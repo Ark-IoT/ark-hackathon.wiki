@@ -2,6 +2,8 @@
 
 ## **Micro Servo**  
 <img src="https://cdn-shop.adafruit.com/310x233/169-06.jpg" width="500"> 
+<br>
+<img src="https://c2.staticflickr.com/6/5472/31084586086_90cf3e51e9_o.jpg" width="500"> 
 
 ## specs
 - Size : 23x11x29 mm
