@@ -22,10 +22,19 @@
 
 ## pinout
 
-| |
-| :---: |
 | [pinout.xyz](https://pinout.xyz/pinout) |
+| :---: |
+| |
 | <img src="https://raw.githubusercontent.com/ignitedPotato/node-red-contrib-pi-blaster/master/pinout.xyz.png" width="350"> |
+
+-----
+
+## documentation
+
+| ** Official RASPBERRY PI DOCUMENTATION** |
+|:--- |
+| |
+| https://github.com/raspberrypi/documentation<br>https://www.raspberrypi.org/documentation/ |
 
 -----
 
@@ -69,3 +78,72 @@
 | **Node-RPIO** | https://github.com/jperkin/node-rpio |
 | | |
 | **WiringPi** | https://github.com/WiringPi/WiringPi |
+| | |
+| **github: Awesome Raspberry Pi** | https://github.com/thibmaek/awesome-raspberry-pi |
+| | |
+| **PiCast** | https://github.com/lanceseidman/PiCAST |
+| | |
+| **PiraCast** | https://github.com/codemonkeyricky/piracast |
+| | |
+| **Tensorflow on Raspberry Pi** | https://github.com/samjabrahams/tensorflow-on-raspberry-pi |
+| | |
+| **PiVPN** | https://github.com/pivpn/pivpn |
+| | |
+| **PiBakery** | https://github.com/davidferguson/pibakery |
+| | |
+| **goSecure** | https://github.com/iadgov/goSecure |
+| | |
+| **Docker-Arm** | https://github.com/alexellis/docker-arm |
+| | |
+| **RPi GPIO** | https://github.com/JamesBarwell/rpi-gpio.js |
+| | |
+| **Node RPIO** | https://github.com/jperkin/node-rpio |
+| | |
+| **WiringPi** | https://github.com/WiringPi/WiringPi |
+| | |
+| **Bare Metal Pi** | https://github.com/PeterLemon/RaspberryPi |
+| | |
+| **Tor Box** | https://github.com/CMoncur/tor_box |
+| | |
+| **Busybox httpd Webserver** | https://github.com/hypriot/rpi-busybox-httpd |
+| | |
+| **RPi Examples** | https://github.com/leon-anavi/rpi-examples |
+| | |
+| **RPi IPFS** | https://github.com/claudiobizzotto/ipfs-rpi |
+| | |
+| **SwissArmyPi** | https://github.com/vs4vijay/SwissArmyPi |
+| | |
+| **RPi Mosquitto** | https://github.com/pascaldevink/rpi-mosquitto |
+| | |
+| **ArkBox** | https://github.com/Ark-IoT/ark-box |
+| | |
+| **PirateBox** | https://github.com/PirateBox-Dev/PirateBoxScripts_Webserver |
+| | |
+| **LibraryBox** | https://github.com/LibraryBox-Dev/LibraryBox-core |
+| | |
+| **Ark-IoT: PaperWallet Pi** | https://github.com/Ark-IoT/ark-paperwallet-pi |
+| | |
+| **PoisonTap** | https://github.com/samyk/poisontap |
+| | |
+| **RetroPie** | https://github.com/RetroPie/RetroPie-Setup |
+| | |
+| **PiMusicBox** | https://github.com/pimusicbox/pimusicbox |
+| | |
+| **FruityWiFi** | https://github.com/xtr4nge/FruityWifi |
+| | |
+| **BerryNet** | https://github.com/DT42/BerryNet |
+
+
+-----
+
+## troubleshooting
+
+| resource | url |
+|:--- |:--- |
+| | |
+| **Raspberry Pi Foundation: Troubleshooting Forum** | https://www.raspberrypi.org/forums/viewforum.php?f=28 |
+| | |
+| **R-Pi Troubleshooting** | https://elinux.org/R-Pi_Troubleshooting |
+
+
+
