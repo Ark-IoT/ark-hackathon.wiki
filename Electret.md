@@ -3,6 +3,8 @@
 ## **Electret Microphone Amplifier**  
 <img src="https://cdn-shop.adafruit.com/310x233/1713-00.jpg" width="500"> 
 
+<img src="https://cdn-learn.adafruit.com/assets/assets/000/014/291/medium640/adafruit_products_dims.gif" width="500"> 
+
 ## specs
 - Supply Voltage: 2.4v-5v
 - Output: Rail-to-Rail - up to to 5vp-p
@@ -17,6 +19,8 @@ src: adafruit.com
 
 | guide | url |
 |:--- |:--- |
+| | |
+| **Adafruit AGC Electret Microphone Amplifier - MAX9814** | https://learn.adafruit.com/adafruit-agc-electret-microphone-amplifier-max9814/overview |
 | | |
 | **MAX9814 Datasheet** | https://cdn-shop.adafruit.com/datasheets/MAX9814.pdf |
 | | |
