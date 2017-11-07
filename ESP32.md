@@ -90,15 +90,33 @@ bottom row:
   > both are 3.3V logic
 - TX/17 - this is the output from the module
 - 21 - General purpose IO pin #21
+- https://www.adafruit.com/product/3405
+
+> The ESP32 is a perfect upgrade from the ESP8266 that has been so popular. In comparison, the ESP32 has way more GPIO, plenty of analog inputs, two analog outputs, multiple extra peripherals (like a spare UART), two cores so you don't have to yield to the WiFi manager, much higher-speed processor, etc. etc! We think that as the ESP32 gets traction, we'll see more people move to this chip exclusively, as it is so full-featured.
+<br>src: adafruit.com
 
 -----
 
 ## guides
 
 | | |
-| :--------: | :-: |
+|:--- |:--- |
 | | |
+| **the Internet of Things with ESP32** | http://esp32.net/ |
 | | |
+| **Espressif ESP32 Overview** | http://espressif.com/en/products/hardware/esp32/overview |
+| | |
+| **Espressif ESP32 Forums** | https://www.esp32.com/ |
+| | |
+| **Espressif: ESP8266 SDK's and Demos** | http://espressif.com/en/support/download/sdks-demos |
+| | |
+| **Espressif: ESP32 Datasheet** | https://espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf |
+| | |
+| **Espressif: ESP32 Technical Sheet** | http://espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf |
+| | |
+| **Adafruit: HUZZAH32 - ESP32 Feather Overview** | https://learn.adafruit.com/adafruit-huzzah32-esp32-feather |
+| | |
+| **Espressif: ESP32 Bluetooth Networking Guide** | http://espressif.com/sites/default/files/documentation/esp32_bluetooth_networking_user_guide_en.pdf |
 
 -----
 
@@ -108,8 +126,26 @@ bottom row:
 |:------- |:- |
 | | |
 | | |
+| **Hackaday.io: ESP32 Projects** | https://hackaday.io/projects?tag=ESP32 |
 | | |
+| **github: Micropython** | https://github.com/micropython/micropython-esp32 |
+| | |
+| **github: Arduino Core for ESP32** | https://github.com/espressif/arduino-esp32 |
+| | |
+| **github: ESP32 Snippets** | https://github.com/nkolban/esp32-snippets |
+| | |
+| **github: Lua-Node ESP32 / ESP8266** | https://github.com/Nicholas3388/LuaNode |
 | | |
 
+
+-----
+
+## troubleshooting
+
+| | |
+|:------- |:- |
+| | |
+| | |
+| | |
 
 -----
