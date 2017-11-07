@@ -2,7 +2,8 @@
 
 ## **DHT22 Temperature-Humidity Sensor**  
 <img src="https://cdn-shop.adafruit.com/310x233/385-00.jpg" width="500"> 
-
+<br>
+<img src="http://embedded-lab.com/blog/wp-content/uploads/2016/01/DHT22pins.jpg" width="500"> 
 
 ## specs
 - Low cost
@@ -26,8 +27,6 @@ src: adafruit.com
 
 | guide | url |
 |:--- |:--- |
-| | |
-| **Adafruit: PIR Overview** | https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/ |
 | | |
 | **Adafruit: DHT22 Datasheet** | https://cdn-shop.adafruit.com/datasheets/DHT22.pdf |
 | | |
