@@ -2,6 +2,8 @@
 
 ## **Adafruit Adalogger FeatherWing - RTC + SD**
 
+<img src="https://cdn-shop.adafruit.com/1200x900/2922-06.jpg" width="800"> 
+
 ## pinout
 
 | https://learn.adafruit.com/adafruit-adalogger-featherwing/pinouts |
@@ -27,3 +29,17 @@
 | **Adafruit: RTC with CircuitPython**| https://learn.adafruit.com/adafruit-adalogger-featherwing/rtc-with-circuitpython |
 | | |
 | **CircuitPython Hardware: SD Cards** | https://learn.adafruit.com/micropython-hardware-sd-cards |
+
+## libraries
+
+| library | url |
+|:--- |:--- |
+| | |
+| **github: DataLogger** | https://github.com/locgt/datalogger |
+| | |
+| **github: Plotly Arduino API** | https://github.com/plotly/arduino-api|
+| | |
+| **github: Arduino Logging Library** | https://github.com/mrRobot62/Arduino-logging-library |
+| | |
+| **github: Arduino DataLogging** | https://github.com/gskielian/Arduino-DataLogging |
+
