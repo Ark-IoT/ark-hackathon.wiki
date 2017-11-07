@@ -3,7 +3,6 @@
 ## **Music Maker FeatherWing w/ Amp**  
 <img src="https://cdn-shop.adafruit.com/1200x900/3436-02.jpg" width="800"> 
 
-
 ## pinout
 
 | https://learn.adafruit.com/adafruit-music-maker-featherwing/pinouts |
