@@ -2,7 +2,8 @@
 
 ## **PIR (motion) Sensor**  
 <img src="https://cdn-shop.adafruit.com/310x233/189-00.jpg" width="500"> 
-
+<br>
+<img src="http://www.learningaboutelectronics.com/images/PIR-motion-sensor-pinout.png" width="500"> 
 
 ## specs
 - Length: 24.03mm/0.94in
