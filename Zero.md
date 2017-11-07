@@ -31,7 +31,7 @@
 
 ## documentation
 
-| ** Official RASPBERRY PI DOCUMENTATION** |
+| **Official RASPBERRY PI DOCUMENTATION** |
 |:--- |
 | |
 | https://github.com/raspberrypi/documentation<br>https://www.raspberrypi.org/documentation/ |
