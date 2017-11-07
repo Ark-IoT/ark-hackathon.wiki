@@ -136,16 +136,36 @@ bottom row:
 | | |
 | **github: Lua-Node ESP32 / ESP8266** | https://github.com/Nicholas3388/LuaNode |
 | | |
-
+| | |
+| **Node MCU for ESP8266** | http://nodemcu.com/index_en.html |
+| | |
+| **github: Adafruit ESP8266** | https://github.com/adafruit/Adafruit_ESP8266 |
+| | |
+| **github: Espressif ESP8266 Arduino Library** | https://github.com/esp8266/Arduino |
+| | |
+| **github: Espressif/ESP8266 MESH DEMO** | https://github.com/espressif/ESP8266_MESH_DEMO |
+| | |
+| **github: gmag11/painlessMesh** | https://github.com/gmag11/painlessMesh |
+| | |
+| **github: me-no-dev/ESPAsyncWebServer** | https://github.com/me-no-dev/ESPAsyncWebServer |
+| | |
+| **github: pulkin/ESP8266 Injection Examples** | https://github.com/pulkin/esp8266-injection-example |
+| | |
+| **github: Robotto/ESPnfc** | https://github.com/Robotto/ESPnfc |
+| | |
+| **github: sglvladi/meshquitto** | https://github.com/sglvladi/meshquitto |
 
 -----
+
+## troubleshooting
 
 ## troubleshooting
 
 | | |
 |:------- |:- |
 | | |
+| **ESP8266/*32: Crashing** | http://arduino-esp8266.readthedocs.io/en/latest/faq/a02-my-esp-crashes.html#introduction |
 | | |
+| **ESP8266/*32: Exception Causes** | https://github.com/esp8266/Arduino/blob/master/doc/exception_causes.rst |
 | | |
 
------
