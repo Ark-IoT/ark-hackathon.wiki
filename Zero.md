@@ -16,6 +16,7 @@
 - HAT-compatible 40-pin header
 - Composite video and reset headers
 - CSI camera connector
+- https://www.raspberrypi.org/
 
 -----
 
@@ -28,26 +29,43 @@
 
 -----
 
-## guides
+## guides & tutorials
 
+| guide | url |
+|:--- |:--- |
 | | |
-| :--------: | :-: |
 | **Adafruit: Raspberry Pi Zero Creation** | https://learn.adafruit.com/raspberry-pi-zero-creation |
+| | |
 | **Raspberry Pi Hardware Guide** | https://www.raspberrypi.org/learning/hardware-guide |
+
+| tutorial | url |
+|:--- |:--- |
+| | |
+| **Adafruit Raspberry Pi Tutorial List**| https://learn.adafruit.com/category/learn-raspberry-pi |
+| | |
+| **Getting started with the Raspberry Pi Zero W WiFi and Bluetooth** | https://blog.adafruit.com/2017/03/03/getting-started-with-the-raspberry-pi-zero-w-wifi-and-bluetooth-piday-raspberrypi-raspberry_pi/ |
+| | |
+| **How To Setup Raspberry Pi Zero W Headless WiFi** | https://core-electronics.com.au/tutorials/raspberry-pi-zerow-headless-wifi-setup.html |
+| | |
+| **SETTING WIFI UP VIA THE COMMAND LINE** | https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md |
 
 -----
 
 ## images
+| os image | url |
+|:--- |:--- |
 | | |
-| :----: | :-: |
 | **Ark-IoT Core Image** | https://github.com/Ark-IoT/ark-iot-core-image| 
+| | |
 | **Raspbian Stretch Lite** | https://www.raspberrypi.org/downloads/raspbian/ |
 
 -----
 
 ## libraries   
 
+| library | url |
+|:--- |:--- |
 | | |
-| :----: | :-: |
 | **Node-RPIO** | https://github.com/jperkin/node-rpio |
+| | |
 | **WiringPi** | https://github.com/WiringPi/WiringPi |
