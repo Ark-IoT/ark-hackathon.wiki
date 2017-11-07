@@ -14,7 +14,7 @@
 - Product Weight: 14.4g / 0.5oz
 - https://www.adafruit.com/product/3330
 
-> TBy changing the voltage applied, it will block light more and more. Starting at about 1.0VDC the glass will start darkening. At about 4.0V the glass will be opaque. 5V is the max recommended voltage. In between you will get darker shades. Note that it is not capable of blocking 100% of light, but it looks like it blocks at least 95%. If you put a bright light behind it, you will see some light shine through!
+> By changing the voltage applied, it will block light more and more. Starting at about 1.0VDC the glass will start darkening. At about 4.0V the glass will be opaque. 5V is the max recommended voltage. In between you will get darker shades. Note that it is not capable of blocking 100% of light, but it looks like it blocks at least 95%. If you put a bright light behind it, you will see some light shine through!
 <br><br>
 Almost no current is used and one the LCD, once activated with a voltage, will stay at that darkness level even if the voltage is removed. So, if you want to have it turn on and off, you'll need to drive it with a 0V signal to 'open' it up, or connect a draining resistor between the two pins to leak the voltage off when not powered.<br>
 src: adafruit.com
