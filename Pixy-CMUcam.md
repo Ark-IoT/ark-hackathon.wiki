@@ -22,10 +22,6 @@
 It can also remember seven different color signatures, find hundreds of objects at the same time, and is super fast - processing at 50 frames a second. Finally, the Pixy CMUCam is also teachable so you can set it up to only send you images that you've specifically told it to look for. It's easy and fast and has an open source application called PixyMon.
 <br> src: adafruit.com
 
-
-| *Please note: If using with high voltages (> 24V) use care and common sense! High voltages require experience, and are only for use by engineers who are comfortable with guidelines and know how to use them safely! |
-| :---: |
-
 ## guides
 
 | guide | url |
