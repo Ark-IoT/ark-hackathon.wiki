@@ -7,7 +7,7 @@ Anyone is welcome to add to this resource!
 
 ## Table of Contents
 * [**General Software**](https://github.com/Ark-IoT/ark-hackathon/wiki/General-Software)
-* [**Awesome ARK SDK and resources: Libraries and Tools**](https://github.com/Guppster/awesome-ark)
+* [**Awesome ARK SDK and resources: Libraries and Tools**](https://github.com/Guppster/awesome-ark#awesome-ark-)
 * [**Hardware Kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/Kit)
   * [**Boards**](https://github.com/Ark-IoT/ark-hackathon/wiki/Boards)
     * [**Raspberry Pi Zero W**](https://github.com/Ark-IoT/ark-hackathon/wiki/Zero)  
