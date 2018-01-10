@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors/) > **pir (motion) sensor**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackathon/wiki/Sensors/) > **pir (motion) sensor**
 
 ## **PIR (motion) Sensor**  
 <img src="https://cdn-shop.adafruit.com/310x233/189-00.jpg" width="500"> 

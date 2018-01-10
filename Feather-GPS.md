@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/modules/) > **Adafruit Ultimate GPS FeatherWing**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackathon/wiki/modules/) > **Adafruit Ultimate GPS FeatherWing**
 
 ## **Adafruit Ultimate GPS FeatherWing**
 <img src="https://cdn-shop.adafruit.com/1200x900/3133-05.jpg" width="800"> 

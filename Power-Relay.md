@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/modules/) > **Adafruit Power Relay FeatherWing**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackathon/wiki/modules/) > **Adafruit Power Relay FeatherWing**
 
 ## **Adafruit Power Relay FeatherWing**  
 <img src="https://cdn-learn.adafruit.com/assets/assets/000/034/896/original/feather_pinouts.jpg?1471579499" width="800"> 

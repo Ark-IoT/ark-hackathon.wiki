@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors/) > **photo cell (cds photoresistor)**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackathon/wiki/Sensors/) > **photo cell (cds photoresistor)**
 
 ## **Photo Cell (CdS photoresistor)**  
 <img src="https://cdn-shop.adafruit.com/310x233/161-00.jpg" width="500"> 

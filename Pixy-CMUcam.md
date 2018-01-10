@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/modules/) > **Pixy CMUcam5 Sensor**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackathon/wiki/modules/) > **Pixy CMUcam5 Sensor**
 
 ## [**Pixy CMUcam5 Sensor**](https://www.adafruit.com/product/1906)  
 <img src="https://cdn-shop.adafruit.com/1200x900/1906-03.jpg" width="800"> 

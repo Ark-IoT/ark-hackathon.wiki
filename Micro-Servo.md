@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors/) > **micro servo**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackathon/wiki/Sensors/) > **micro servo**
 
 ## **Micro Servo**  
 <img src="https://cdn-shop.adafruit.com/310x233/169-06.jpg" width="500"> 

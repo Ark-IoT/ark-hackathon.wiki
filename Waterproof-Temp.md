@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors/) > **waterproof DS18B20 digital temperature sensor**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackathon/wiki/Sensors/) > **waterproof DS18B20 digital temperature sensor**
 
 ## **Waterproof DS18B20 Digital temperature Sensor**
 

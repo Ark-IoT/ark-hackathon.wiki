@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Sensors/) > **piezo buzzer**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**sensors**](https://github.com/Ark-IoT/ark-hackathon/wiki/Sensors/) > **piezo buzzer**
 
 ## **Piezo Buzzer**  
 <img src="https://cdn-shop.adafruit.com/310x233/160-01.jpg" width="500"> 

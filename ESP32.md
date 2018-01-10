@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Kit) > [**primary boards**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/Boards/) > ESP32
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/Kit) > [**primary boards**](https://github.com/Ark-IoT/ark-hackathon/wiki/Boards/) > ESP32
 
 
 ## Adafruit Feather Huzzah32 (ESP32)

@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackprinceton/wiki/modules/) > **Music Maker FeatherWing w/ Amp**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > [**kit**](https://github.com/Ark-IoT/ark-hackathon/wiki/kit) > [**modules**](https://github.com/Ark-IoT/ark-hackathon/wiki/modules/) > **Music Maker FeatherWing w/ Amp**
 
 ## **Music Maker FeatherWing w/ Amp**  
 <img src="https://cdn-shop.adafruit.com/1200x900/3436-02.jpg" width="800"> 

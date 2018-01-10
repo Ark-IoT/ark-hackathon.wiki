@@ -1,4 +1,4 @@
-#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackprinceton/wiki) > **general software**
+#### [**welcome aboard**](https://github.com/Ark-IoT/ark-hackathon/wiki) > **general software**
 
 
 ## IDE's
